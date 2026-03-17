@@ -4,7 +4,6 @@
 <title>BMI Calculator</title>
 
 <style>
-
 body{
 background-image:url("bmi.jpg");
 background-size:cover;
@@ -43,6 +42,13 @@ margin-top:15px;
 cursor:pointer;
 }
 
+a{
+display:inline-block;
+margin-top:20px;
+color:white;
+text-decoration:none;
+font-size:18px;
+}
 </style>
 
 </head>
@@ -60,18 +66,16 @@ cursor:pointer;
 <input type="text" name="last_name" placeholder="Last Name" required>
 
 <div class="row">
-
 <input type="number" name="age" placeholder="Age" required>
-
 <input type="number" name="weight" placeholder="Weight (kg)" required>
-
 <input type="number" name="height" placeholder="Height (m)" step="0.01" required>
-
 </div>
 
 <button type="submit">Calculate</button>
 
 </form>
+
+<a href="records.php">View All Records</a>
 
 </div>
 
