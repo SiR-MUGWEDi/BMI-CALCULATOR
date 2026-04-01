@@ -1,0 +1,78 @@
+body{
+    background-image:url("bmi.jpg");
+    background-size:cover;
+    background-position:center;
+    font-family:Arial;
+    text-align:center;
+    color:white;
+    margin:0;
+    padding:0;
+}
+
+.container{
+    margin-top:100px;
+}
+
+input{
+    display:block;
+    margin:10px auto;
+    padding:12px;
+    width:250px;
+    border-radius:8px;
+    border:none;
+}
+
+.row input{
+    display:inline-block;
+    width:120px;
+}
+
+button{
+    padding:12px 40px;
+    border:none;
+    border-radius:25px;
+    background:#1e88b8;
+    color:white;
+    font-size:16px;
+    margin-top:15px;
+    cursor:pointer;
+}
+
+.box{
+    width:380px;
+    margin:100px auto;
+    background:rgba(255,255,255,0.25);
+    padding:30px;
+    border-radius:12px;
+}
+
+table{
+    margin:30px auto;
+    border-collapse:collapse;
+    width:95%;
+    background:white;
+    color:black;
+}
+
+th, td{
+    border:1px solid #ccc;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#1e88b8;
+    color:white;
+}
+
+a{
+    text-decoration:none;
+    color:yellow;
+    font-weight:bold;
+    margin:5px;
+}
+
+.error{
+    color:yellow;
+    font-size:14px;
+}
